@@ -1,35 +1,33 @@
 # Sadgod
-🧪 Objetivo do Projeto
+🧪 Project Objective
 
-Demonstrar como scripts maliciosos costumam se comportar
+Demonstrate how malicious scripts typically behave
 
-Ensinar como identificar padrões perigosos em arquivos .bat
+Teach how to identify dangerous patterns in .bat files
 
-Permitir testes seguros em VMs
+Enable safe testing on VMs
 
-Incentivar aprendizado sobre automação e segurança
+Encourage learning about automation and security
 
-Introduzir iniciantes aos conceitos de scripting no Windows
-
-
+Introduce beginners to the concepts of scripting in Windows
 
 ---
 
-🔍 O que É Simulado Aqui?
+🔍 What is Simulated Here?
 
-Os scripts deste repositório não realizam nenhuma ação destrutiva, mas simulam:
+The scripts in this repository do not perform any destructive actions, but they simulate:
 
-Abertura repetida de processos
+Repeated opening of processes
 
-Loops que parecem infinitos
+Apparently endless loops
 
-Execução de múltiplos comandos encadeados
+Execution of multiple chained commands
 
-Automação de navegação
+Navigation automation
 
-Ações típicas de um “prank script”
+Actions typical of a "prank script"
 
-Mensagens e comportamentos que imitam scripts maliciosos reais
+Messages and behaviors that mimic real malicious scripts
 //////////////////
 🧪 Project Objective
 
@@ -39,7 +37,8 @@ Teach how to identify dangerous patterns in .bat files
 
 Enable safe testing on VMs
 
-Encourage learning About automation and security
+Encourage learning about automation and security
 
 Introducing beginners to the concepts of scripting in Windows
-(I used Aí to generate this text, okay? I'm not good with texts. )
+
+(I used Ai to generate this text, okay? I'm not good with texts.)
